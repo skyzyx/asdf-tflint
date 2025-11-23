@@ -7,7 +7,7 @@
 ## Install
 
 ```bash
-asdf plugin-add tflint https://github.com/skyzyx/asdf-tflint
+asdf plugin add tflint https://github.com/skyzyx/asdf-tflint
 ```
 
 ## Use
